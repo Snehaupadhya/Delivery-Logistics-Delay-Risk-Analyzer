@@ -38,7 +38,7 @@ It provides an interactive dashboard for monitoring delivery performance, analyz
 - Random Forest shipment risk assessment.
 ## 📸 Dashboard Preview
 
-![Delivery Logistics Dashboard](docs/dashboard.png)
+![Delivery Logistics Dashboard](docs/dashboard1.png)
 
 ## 🤖 Machine Learning
 
