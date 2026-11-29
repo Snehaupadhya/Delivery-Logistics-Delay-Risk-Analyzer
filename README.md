@@ -36,6 +36,9 @@ It provides an interactive dashboard for monitoring delivery performance, analyz
 - Regional delivery performance.
 - Interactive dashboard filters.
 - Random Forest shipment risk assessment.
+## 📸 Dashboard Preview
+
+![Delivery Logistics Dashboard](docs/dashboard.png)
 
 ## 🤖 Machine Learning
 
